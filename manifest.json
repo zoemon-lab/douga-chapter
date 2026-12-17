@@ -1,0 +1,27 @@
+{
+  "name": "ドウガチャプター｜動画の目次づくり",
+  "short_name": "ドウガチャプター",
+  "description": "授業動画・解説動画に「0:00 はじめに」の形で目次（チャプター）をつけます。動画を見ながらボタンを押すだけで時刻を入れられ、YouTubeの説明欄にそのまま貼れる文、各チャプターに飛べる時間つきリンク、動画と各チャプターのQRコードが入っ",
+  "id": "/douga-chapter/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b91c1c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
